@@ -14,6 +14,7 @@ Codelab acuan: <https://jti-polinema.github.io/flutter-codelab/>
 | 7 | `07-week-7-clean-architecture/` | Refactor feature-first: domain/data/presentation | selesai |
 | 8 | `08-week-8-mid-project-review/` | Git Flow, review checklist, CI | selesai (PR simulasi lokal) |
 | 9 | `09-week-9-ai-assisted-development/` | Search + empty state dengan AI, log verifikasi | selesai |
+| 10 | `10-week-10-ai-feature-integration/` | Chat AI (Gemini SSE) + fallback FAQ offline, kuota, sensor privasi | selesai (butuh API key untuk jalur model) |
 
 Project yang berjalan (dua terakhir):
 
